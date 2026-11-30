@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-15T05:45:44Z",
+  "generated_at": "2026-11-30T13:06:26Z",
   "format_version": 1,
   "sources": {
     "BankDE": {
@@ -57,13 +57,13 @@
     },
     "OtherBypass": {
       "domain": 1,
-      "domain_suffix": 4
+      "domain_suffix": 5
     }
   },
   "output": {
     "direct": {
       "domain": 27,
-      "domain_suffix": 245,
+      "domain_suffix": 246,
       "domain_keyword": 17,
       "domain_regex": 12,
       "ip_cidr": 13

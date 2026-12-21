@@ -23,10 +23,6 @@ sources:
     path: BrokerHK.yaml
     behavior: classical
 
-  - name: BrokerUS
-    path: BrokerUS.yaml
-    behavior: classical
-
   - name: Wise
     url: https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/main/VirtualFinance/Wise.yaml
     behavior: classical

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:06:26Z",
+  "generated_at": "2026-12-21T02:52:26Z",
   "format_version": 1,
   "sources": {
     "BankDE": {
@@ -32,11 +32,6 @@
       "domain_suffix": 5,
       "ip_cidr": 2
     },
-    "BrokerUS": {
-      "domain_keyword": 2,
-      "domain_suffix": 16,
-      "ip_cidr": 2
-    },
     "Wise": {
       "domain_keyword": 1,
       "domain_suffix": 1
@@ -63,10 +58,10 @@
   "output": {
     "direct": {
       "domain": 27,
-      "domain_suffix": 246,
-      "domain_keyword": 17,
+      "domain_suffix": 231,
+      "domain_keyword": 15,
       "domain_regex": 12,
-      "ip_cidr": 13
+      "ip_cidr": 11
     }
   },
   "warnings": [

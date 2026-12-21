@@ -8,11 +8,7 @@ sources:
     behavior: classical
 
   - name: BankUS
-    url: https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/main/Bank/BankUS_Domain.yaml
-    behavior: domain
-
-  - name: BankSG
-    url: https://raw.githubusercontent.com/Accademia/Additional_Rule_For_Clash/main/Bank/BankSG_Domain.yaml
+    path: BankUS_Domain.yaml
     behavior: domain
 
   - name: BankUK
